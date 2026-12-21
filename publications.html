@@ -2,8 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications – Bikram Pal</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .pubs li { margin-bottom: 1.4em; }
+    .pubs summary { cursor: pointer; font-size: 0.9em; margin-top: 0.3em; width: max-content; }
+    .bib { border-left: 2px solid currentColor; padding-left: 0.8em; margin: 0.5em 0 0; }
+    .bib pre { overflow-x: auto; font-size: 0.82em; line-height: 1.45; margin: 0 0 0.5em; }
+    .bib button { font: inherit; font-size: 0.85em; padding: 0.2em 0.8em; cursor: pointer; }
+  </style>
 </head>
 
 <body>
@@ -20,30 +28,120 @@
 
 <h1>Publications</h1>
 
-
-<ul>
+<ul class="pubs">
   <li>
-    Conductance fluctuations in random resistor network with hyperuniform disorder<br>
+    Conductance fluctuations in random resistor networks with hyperuniform disorder<br>
     <strong>Bikram Pal</strong><br>
-    <a href="https://doi.org/10.1088/1742-5468/ae64e0" target="_blank"><em>Journal of Statistical Mechanics: Theory and Experiments</em>, 053205 (2026)</a>
+    <a href="https://doi.org/10.1088/1742-5468/ae64e0" target="_blank" rel="noopener"><em>Journal of Statistical Mechanics: Theory and Experiment</em>, 053205 (2026)</a>,
+    <a href="https://arxiv.org/abs/2604.24789" target="_blank" rel="noopener">arXiv:2604.24789</a>
+    <details>
+      <summary>BibTeX</summary>
+      <div class="bib">
+<pre>@article{Pal2026Conductance,
+  author  = {Pal, Bikram},
+  title   = {Conductance fluctuations in random resistor networks with hyperuniform disorder},
+  journal = {Journal of Statistical Mechanics: Theory and Experiment},
+  volume  = {2026},
+  number  = {5},
+  pages   = {053205},
+  year    = {2026},
+  doi     = {10.1088/1742-5468/ae64e0},
+  eprint  = {2604.24789},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.stat-mech}
+}</pre>
+        <button type="button">Copy BibTeX</button>
+      </div>
+    </details>
   </li>
+
   <li>
     Dynamical slowdown, bottlenecks, and multiscaling in Voigt-regularised turbulence<br>
     A. Kankaria<sup>†</sup>, <strong>Bikram Pal</strong><sup>†</sup>, E. S. Titi and S. S. Ray (<sup>†</sup>contributed equally)<br>
-    <a href="https://arxiv.org/abs/2608.27355" target="_blank"> arXiv:2608.27355</a>
+    <a href="https://arxiv.org/abs/2608.27355" target="_blank" rel="noopener">arXiv:2608.27355</a>
+    <details>
+      <summary>BibTeX</summary>
+      <div class="bib">
+<pre>@misc{Kankaria2026Voigt,
+  author = {Kankaria, Anikat and Pal, Bikram and Titi, Edriss S. and Ray, Samriddhi Sankar},
+  title  = {Dynamical slowdown, bottlenecks, and multiscaling in {Voigt}-regularised turbulence},
+  year   = {2026},
+  eprint = {2608.27355},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.flu-dyn},
+  url    = {https://arxiv.org/abs/2608.27355}
+}</pre>
+        <button type="button">Copy BibTeX</button>
+      </div>
+    </details>
   </li>
+
   <li>
     Signatures of intermittency in active nematic turbulence<br>
     <strong>Bikram Pal</strong> and A. Kankaria<br>
-    <a href="https://doi.org/10.48550/arXiv.2612.19177" target="_blank">arXiv:2612.19177</a>
+    <a href="https://arxiv.org/abs/2612.19177" target="_blank" rel="noopener">arXiv:2612.19177</a>
+    <details>
+      <summary>BibTeX</summary>
+      <div class="bib">
+<pre>@misc{Pal2026Signatures,
+  author = {Pal, Bikram and Kankaria, Anikat},
+  title  = {Signatures of intermittency in active nematic turbulence},
+  year   = {2026},
+  eprint = {2612.19177},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.flu-dyn},
+  url    = {https://arxiv.org/abs/2612.19177}
+}</pre>
+        <button type="button">Copy BibTeX</button>
+      </div>
+    </details>
   </li>
+
   <li>
     A theory of intermittency in active nematics at a low density of defects<br>
     <strong>Bikram Pal</strong><br>
-    <!--<a href="https://doi.org/10.48550/arXiv.2612.19177" target="_blank">arXiv:2612.19177</a> -->
+    <a href="https://arxiv.org/abs/2612.31225" target="_blank" rel="noopener">arXiv:2612.31225</a>
+    <details>
+      <summary>BibTeX</summary>
+      <div class="bib">
+<pre>@misc{Pal2026Theory,
+  author = {Pal, Bikram},
+  title  = {A theory of intermittency in active nematics at a low density of defects},
+  year   = {2026},
+  eprint = {2612.31225},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2612.31225}
+}</pre>
+        <button type="button">Copy BibTeX</button>
+      </div>
+    </details>
   </li>
 </ul>
 
 </div>
+
+<script>
+  document.querySelectorAll('.bib button').forEach(function (button) {
+    var pre = button.parentElement.querySelector('pre');
+
+    // If the clipboard is unavailable, select the text for manual copying.
+    function selectText() {
+      var range = document.createRange();
+      range.selectNodeContents(pre);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      button.textContent = 'Press Ctrl+C / ⌘C';
+    }
+
+    button.addEventListener('click', function () {
+      if (!navigator.clipboard) { selectText(); return; }
+      navigator.clipboard.writeText(pre.textContent).then(function () {
+        button.textContent = 'Copied';
+        setTimeout(function () { button.textContent = 'Copy BibTeX'; }, 1500);
+      }, selectText);
+    });
+  });
+</script>
 </body>
 </html>
