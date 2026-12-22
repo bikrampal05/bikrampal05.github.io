@@ -2,173 +2,113 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-
-  <!-- Mobile responsiveness -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Bengali font -->
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
-
-  <title>Bikram Pal</title>
-
+  <title>Notes | Bikram Pal</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .tabs { display: flex; flex-wrap: wrap; gap: 0 1.6em; border-bottom: 1px solid #ccc; margin: 1.2em 0 0.8em; }
+    .tabs button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 0.5em 0; cursor: pointer; opacity: 0.6; }
+    .tabs button:hover { opacity: 1; }
+    .tabs button[aria-pressed="true"] { opacity: 1; font-weight: bold; border-bottom-color: currentColor; }
+    .notes ul { list-style: none; margin: 0; padding: 0; }
+    .notes li { display: flex; gap: 1em; padding: 0.55em 0; border-bottom: 1px solid #eee; }
+    .notes .code { flex: 0 0 5.5em; opacity: 0.6; font-variant-numeric: tabular-nums; }
+    .notes li a { text-decoration: none; }
+    .notes li a:hover { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
-
-  <div class="container">
-    
+<div class="container">
 <div class="page">
-<p class="nav">
-  <a href="home.html">Home</a>
-  <a href="research.html">Research</a>
-  <a href="publications.html">Publications</a>
-  <a href="notes.html">Notes</a>
-  <a href="gallery.html">Gallery</a>
-  <a href="links.html">Links</a>
-</p>
-
-<table class="header-table">
-  <tr>
-    <!-- Profile photo -->
-    <td class="photo">
-      <img src="images/20260711_174025(1).jpg" alt="Profile photo">
-    </td>
-
-    <!-- Main info -->
-    <td class="info">
-      <h1>Bikram Pal</h1>
-
-        <p class="position">
-          Department of Physical Sciences<br>
-          Indian Institute of Science Education and Research Kolkata
-        </p>
-        
-        <p class="correspondence">
-          Campus Road, Mohanpur, 741246, India<br>
-          Email: bikram25052005[at]gmail[dot]com<br>
-        </p>
-        
-        <p class="profiles">
-          <a href="https://scholar.google.com/citations?user=cB44vDIAAAAJ&hl=en" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Scholar_logo.svg"
-                 alt="Google Scholar" class="icon">
-            Google Scholar
-          </a>
-        
-          <a href="https://orcid.org/0009-0000-4051-4450" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg"
-                 alt="ORCID ID" class="icon">
-            ORCID
-          </a>
-        </p>      
-    </td>
-
-    <!-- Logo -->
-    <td class="logo">
-      <img src="images/logo.png" alt="Institute logo">
-    </td>
-  </tr>
-</table>
-
-  <h2></h2>
-  <p>
-    Greetings!<br>
-    I am Bikram Pal, a 4th year Master of Science (Integrated) student at the Department of Physical Sciences, Indian Institute of Science Education and Research Kolkata. Apart from physics, I also take interest in problems of pure mathematics. 
+  <p class="nav">
+    <a href="home.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="notes.html">Notes</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="links.html">Links</a>
   </p>
-  <p>
-    My research interest is broadly to understand the <em>physics of complex systems</em>. 
-    I have held a couple of research internship positions in the past that have helped me to grow towards this goal. 
-    My current spectrum of research is broad (and multifractal) due to that reason. 
-    My interests span both equilibrium and non-equilibrium statistical physics : Phase transistions and critical phenomena, intermittency in turbulent flows, self-orgnaization and pattern formation in active matter. 
-    I am working in collaboration with the International Centre for Theoretical Sciences, Tata Institute of Fundamental Research (ICTS-TIFR), Bengaluru (formerly as an <em>NIUS scholar of 2024 batch</em>) with <a href="https://www.icts.res.in/people/samriddhi-sankar-ray" target="_blank">Prof. Samriddhi Sankar Ray</a> and <a href="https://en.wikipedia.org/wiki/Deepak_Dhar" target="_blank">Prof. Deepak Dhar</a>. 
-    Recently, I served as a Research Intern at the Department of Living Matter Physics, Max Planck Institute for Dynamics and Self-Organization, Göttingen, Germany, where I worked with <a href="https://en.wikipedia.org/wiki/Ramin_Golestanian" target="_blank">Prof. Ramin Golestanian</a>  
-  </p>
-  <table class="info-picture">
-  <tr>
-    <td class="text">
-      <p>
-        Besides, I am a football aficionado and an unapologetic fan of Mohunbagan (মোহনবাগান), FC Barcelona and Lionel Messi. This passion has kept me awake through countless derbies and Champions League nights for more than a decade, gradually turning me into a (self-proclaimed) football pundit. Also I have good (in my opininion) taste in Bengali and Hindi music; especially of Ustad Rahat Fateh Ali Khan, Anupam Roy and Mohammed Rafi.
-      </p>
-    </td>
-    <td class="image">
-      <img src="images/messi.jpg" alt="Illustration">
-    </td>
-  </tr>
-</table>
-      <p>
-       You can view a P.D.F. version of my brief C.V. <a href="files/short_cv.pdf" target="_blank">here</a> :)
-      </p>
-<div class="flagcounter">
-  <a href="http://s01.flagcounter.com/more/3q6y">
-    <img src="https://s01.flagcounter.com/count2/3q6y/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/"
-         alt="Visitor counter">
-  </a>
-</div>
 
-</div>
+  <div class="notes">
+    <h1>Course notes</h1>
+    <p>In case you find a typo please email me at bp23ms109[at]iiserkol[dot]ac[dot]in</p>
 
+    <section data-term="Spring 2025">
+      <h2>Spring 2025</h2>
+      <ul>
+        <li><span class="code">MA2201</span><a href="https://drive.google.com/drive/folders/10iR_SCkcXwT9qvVV-LE9MW9bpGYHcZgj?usp=sharing">Analysis II</a></li>
+        <li><span class="code">MA2204</span><a href="https://drive.google.com/drive/folders/1EhSjttDvrQyMLVEu_80380uIc5XfjCxR?usp=sharing">Probability &amp; Statistics II</a></li>
+        <li><span class="code">MA2205</span><a href="https://drive.google.com/drive/folders/1tuRwkce1NBIRsIwW1n94Tjt7mYuoRLt_?usp=sharing">Group Theory</a></li>
+        <li><span class="code">PH2102</span><a href="https://drive.google.com/drive/folders/10YU_Td6mhKiVTQFp3IQh6ycwpFbfCEyq?usp=sharing">Thermal Physics</a></li>
+        <li><span class="code">PH2101</span><a href="https://drive.google.com/drive/folders/1ULGP2Lnfu26DSt5RMXBWgvQdXIbHQ9_x?usp=sharing">Quantum Mechanics I</a></li>
+        <li><span class="code">PH2203</span><a href="https://drive.google.com/drive/folders/14bJi69F90WcM6Rv25i63rqxCl6qf4sG_?usp=sharing">Modern Physics Laboratory</a></li>
+        <li><span class="code">PH2104</span><a href="https://drive.google.com/drive/folders/1iCpmDCPDL092Uhq7S1Lir3g1PxuKlGsE?usp=sharing">Mathematical Methods I</a></li>
+        <li><span class="code">CS2201</span><a href="https://drive.google.com/drive/folders/1tVtp3q0DC8btS5DD2I5gPAOwgYZfglQ5?usp=sharing">Introduction to Computation</a></li>
+      </ul>
+    </section>
+
+    <section data-term="Autumn 2024">
+      <h2>Autumn 2024</h2>
+      <ul>
+        <li><span class="code">MA2101</span><a href="https://drive.google.com/drive/folders/1m5_ARL8ecJ52x7zaVYvMmheYP8uv3COR">Analysis I</a></li>
+        <li><span class="code">MA2102</span><a href="https://drive.google.com/drive/folders/1Ns-66m5lnFXqliT88A4-hDCQ6dAjqZLJ">Linear Algebra</a></li>
+        <li><span class="code">MA2104</span><a href="https://drive.google.com/drive/folders/1VaF9YpoQ1hbnMks0hiBdUgGjKQFHo-Wa">Probability &amp; Statistics I</a></li>
+        <li><span class="code">PH2102</span><a href="https://drive.google.com/drive/folders/1Aw5GN5v7mjwCoSBZ6v2Rdd57_lIKZaUA">Mechanics II</a></li>
+        <li><span class="code">PH2101</span><a href="https://drive.google.com/drive/folders/1276jVq4zaf8PuWV62qHYS8GkGKUEMycN">Waves and Optics</a></li>
+        <li><span class="code">PH2103</span><a href="https://drive.google.com/drive/folders/1W6xm1qizAZsyaA5qDButJZRI7GEH7ZkC">Optics Laboratory</a></li>
+        <li><span class="code">ES2103</span><a href="https://drive.google.com/drive/folders/1RfCXDLgLYNoKAB8mBaQ9xnngb2XDdWWl">Rocks, Minerals and Deformation</a></li>
+        <li><span class="code">ES2104</span><a href="https://drive.google.com/drive/folders/148YyVu_-A9MxzR6YJyZs1W876_ke69iq">Geophysics</a></li>
+        <li><span class="code">ES2105</span><a href="https://drive.google.com/drive/folders/1YJfhtnoZXeouJV53wXLlItPue3nnONMu">Earth Science Laboratory</a></li>
+      </ul>
+    </section>
+
+    <section data-term="Spring 2024">
+      <h2>Spring 2024</h2>
+      <ul>
+        <li><span class="code">MA1201</span><a href="https://drive.google.com/drive/folders/10cHbWbHLj9m_y8FpXQVgpWIqeBzbc1Xu">Mathematics II</a></li>
+        <li><span class="code">PH1201</span><a href="https://drive.google.com/drive/folders/1WRIUW2GOx4vfRcNAaiIiREbdnUq7OGs4">Electricity &amp; Magnetism</a></li>
+        <li><span class="code">CH1201</span><a href="https://drive.google.com/drive/folders/11n57auoACADCcOXRyTz8xc9omRlCwzbn">Elements of Chemistry II</a></li>
+        <li><span class="code">LS1201</span><a href="https://drive.google.com/drive/folders/1g-Zl0vPAbgAtJEujpqkqYeaoMK7sK9JI">Introduction to Biology II</a></li>
+        <li><span class="code">ES1201</span><a href="https://drive.google.com/drive/folders/16BZ08Ks9u6alJurojvarLo59-TxtClKq">Earth System Processes</a></li>
+        <li><span class="code">PH1202</span><a href="https://drive.google.com/drive/folders/1ET1N2ypuJ5eQ49ZC4GNow3pedEuiLqtG">Physics Laboratory</a></li>
+        <li><span class="code">CH1202</span><a href="https://drive.google.com/drive/folders/1gM9KzYv6hGdJdI8K3cYF_edyFqP7tAoY">General Chemistry Laboratory</a></li>
+      </ul>
+    </section>
+
+    <section data-term="Autumn 2023">
+      <h2>Autumn 2023</h2>
+      <ul>
+        <li><span class="code">MA1101</span><a href="https://drive.google.com/drive/folders/1p9FjYAE3mz1ztGbXZuQh7uhfKM5FocQK">Mathematics I</a></li>
+        <li><span class="code">PH1101</span><a href="https://drive.google.com/file/d/1iC20Of9U_2WghIA4pWhtpBcjvcZlbFO8/view">Mechanics I</a></li>
+        <li><span class="code">CH1101</span><a href="https://drive.google.com/drive/folders/1-TN9xT45rsA_EG162jx7RLCHWNiiRjhY">Elements of Chemistry I</a></li>
+        <li><span class="code">ES1101</span><a href="https://drive.google.com/drive/folders/1uygYL7FIpQjQb5Zf9PIdkgwxryFYzwE3">Introduction to Earth Science</a></li>
+        <li><span class="code">CS1101</span><a href="https://drive.google.com/drive/folders/1ePit6zFvrVvcex6U2VPjRh7NjSG9rBsr">Introduction to Computer Programming</a></li>
+        <li><span class="code">LS1102</span><a href="https://drive.google.com/drive/folders/189gixGMcDeCdzRwBVE3YFffqjn9o-TUX">Biology Laboratory</a></li>
+      </ul>
+    </section>
   </div>
+</div>
+</div>
+<script>
+  const sections = [...document.querySelectorAll('.notes section')];
+  const bar = document.createElement('div');
+  bar.className = 'tabs';
+  const buttons = sections.map((section, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = section.dataset.term;
+    b.onclick = () => show(i);
+    section.querySelector('h2').hidden = true;
+    bar.appendChild(b);
+    return b;
+  });
+  function show(i) {
+    sections.forEach((s, j) => s.hidden = j !== i);
+    buttons.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  }
+  sections[0].before(bar);
+  show(0);
+</script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>Spring 2025</h2>
-  <p>
-    <a href="https://drive.google.com/drive/folders/10iR_SCkcXwT9qvVV-LE9MW9bpGYHcZgj?usp=sharing">Analysis II (MA2201)</a> •
-    <a href="https://drive.google.com/drive/folders/1EhSjttDvrQyMLVEu_80380uIc5XfjCxR?usp=sharing">Probability &amp; Statistics II (MA2204)</a> •
-    <a href="https://drive.google.com/drive/folders/1tuRwkce1NBIRsIwW1n94Tjt7mYuoRLt_?usp=sharing">Group Theory (MA2205)</a> •
-    <a href="https://drive.google.com/drive/folders/10YU_Td6mhKiVTQFp3IQh6ycwpFbfCEyq?usp=sharing">Thermal Physics (PH2102)</a> •
-    <a href="https://drive.google.com/drive/folders/1ULGP2Lnfu26DSt5RMXBWgvQdXIbHQ9_x?usp=sharing">Quantum Mechanics I (PH2101)</a> •
-    <a href="https://drive.google.com/drive/folders/14bJi69F90WcM6Rv25i63rqxCl6qf4sG_?usp=sharing">Modern Physics Laboratory (PH2203)</a> •
-    <a href="https://drive.google.com/drive/folders/1iCpmDCPDL092Uhq7S1Lir3g1PxuKlGsE?usp=sharing">Mathematical Methods I (PH2104)</a> •
-    <a href="https://drive.google.com/drive/folders/1tVtp3q0DC8btS5DD2I5gPAOwgYZfglQ5?usp=sharing">Introduction to Computation (CS2201)</a>
-  </p>
-
-  <h2>Autumn 2024</h2>
-  <p>
-    <a href="https://drive.google.com/drive/folders/1m5_ARL8ecJ52x7zaVYvMmheYP8uv3COR">Analysis I (MA2101)</a> •
-    <a href="https://drive.google.com/drive/folders/1Ns-66m5lnFXqliT88A4-hDCQ6dAjqZLJ">Linear Algebra (MA2102)</a> •
-    <a href="https://drive.google.com/drive/folders/1VaF9YpoQ1hbnMks0hiBdUgGjKQFHo-Wa">Probability &amp; Statistics I (MA2104)</a> •
-    <a href="https://drive.google.com/drive/folders/1Aw5GN5v7mjwCoSBZ6v2Rdd57_lIKZaUA">Mechanics II (PH2102)</a> •
-    <a href="https://drive.google.com/drive/folders/1276jVq4zaf8PuWV62qHYS8GkGKUEMycN">Waves and Optics (PH2101)</a> •
-    <a href="https://drive.google.com/drive/folders/1W6xm1qizAZsyaA5qDButJZRI7GEH7ZkC">Optics Laboratory (PH2103)</a> •
-    <a href="https://drive.google.com/drive/folders/1RfCXDLgLYNoKAB8mBaQ9xnngb2XDdWWl">Rocks, Minerals and Deformation (ES2103)</a> •
-    <a href="https://drive.google.com/drive/folders/148YyVu_-A9MxzR6YJyZs1W876_ke69iq">Geophysics (ES2104)</a> •
-    <a href="https://drive.google.com/drive/folders/1YJfhtnoZXeouJV53wXLlItPue3nnONMu">Earth Science Laboratory (ES2105)</a>
-  </p>
-
-  <h2>Spring 2024</h2>
-  <p>
-    <a href="https://drive.google.com/drive/folders/10cHbWbHLj9m_y8FpXQVgpWIqeBzbc1Xu">Mathematics II (MA1201)</a> •
-    <a href="https://drive.google.com/drive/folders/1WRIUW2GOx4vfRcNAaiIiREbdnUq7OGs4">Electricity &amp; Magnetism (PH1201)</a> •
-    <a href="https://drive.google.com/drive/folders/11n57auoACADCcOXRyTz8xc9omRlCwzbn">Elements of Chemistry II (CH1201)</a> •
-    <a href="https://drive.google.com/drive/folders/1g-Zl0vPAbgAtJEujpqkqYeaoMK7sK9JI">Introduction to Biology II (LS1201)</a> •
-    <a href="https://drive.google.com/drive/folders/16BZ08Ks9u6alJurojvarLo59-TxtClKq">Earth System Processes (ES1201)</a> •
-    <a href="https://drive.google.com/drive/folders/1ET1N2ypuJ5eQ49ZC4GNow3pedEuiLqtG">Physics Laboratory (PH1202)</a> •
-    <a href="https://drive.google.com/drive/folders/1gM9KzYv6hGdJdI8K3cYF_edyFqP7tAoY">General Chemistry Laboratory (CH1202)</a>
-  </p>
-
-  <h2>Autumn 2023</h2>
-  <p>
-    <a href="https://drive.google.com/drive/folders/1p9FjYAE3mz1ztGbXZuQh7uhfKM5FocQK">Mathematics I (MA1101)</a> •
-    <a href="https://drive.google.com/file/d/1iC20Of9U_2WghIA4pWhtpBcjvcZlbFO8/view">Mechanics I (PH1101)</a> •
-    <a href="https://drive.google.com/drive/folders/1-TN9xT45rsA_EG162jx7RLCHWNiiRjhY">Elements of Chemistry I (CH1101)</a> •
-    <a href="https://drive.google.com/drive/folders/1uygYL7FIpQjQb5Zf9PIdkgwxryFYzwE3">Introduction to Earth Science (ES1101)</a> •
-    <a href="https://drive.google.com/drive/folders/1ePit6zFvrVvcex6U2VPjRh7NjSG9rBsr">Introduction to Computer Programming (CS1101)</a> •
-    <a href="https://drive.google.com/drive/folders/189gixGMcDeCdzRwBVE3YFffqjn9o-TUX">Biology Laboratory (LS1102)</a>
-  </p>

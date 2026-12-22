@@ -4,7 +4,28 @@
   <meta charset="utf-8">
   <title>Gallery – Bikram Pal</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali&family=Kalam&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .grid figure { margin: 0; }
+    .grid img, .grid video { display: block; width: 100%; height: auto; border-radius: 4px; }
+    .grid img { cursor: zoom-in; }
+    .grid figcaption { font-size: 0.9em; opacity: 0.7; margin-top: 0.4em; }
+    dialog { border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 94vh; }
+    dialog img { display: block; max-width: 94vw; max-height: 90vh; cursor: zoom-out; }
+    dialog::backdrop { background: rgba(0,0,0,0.85); }
+
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2em 2em; align-items: start; padding-top: 0.5em; }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+    .grid figure { background: #fff; padding: 10px 10px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.2), 0 10px 24px rgba(0,0,0,.12); }
+    .grid figure { transform: rotate(-1.4deg); transition: transform .25s; }
+    .grid figure:nth-child(even) { transform: rotate(1.2deg); }
+    .grid figure:nth-child(3n) { transform: rotate(-0.5deg); }
+    .grid figure:hover, .grid figure:focus-within { transform: none; }
+    .grid img, .grid video { border-radius: 0; }
+    .grid figcaption { font-family: "Kalam", "Noto Serif Bengali", cursive; color: #222; opacity: 1; text-align: center; font-size: 1.05em; margin-top: 0.6em; }
+    @media (prefers-reduced-motion: reduce) { .grid figure { transition: none; } }
+  </style>
 </head>
 
 <body>
@@ -19,54 +40,80 @@
     <a href="links.html">Links</a>
   </p>
 
- <h1>Gallery</h1>
-
-<div class="gallery-vertical">
-
-  <figure>
-    <img src="images/thun.jpg" alt="thun">
-    <figcaption>Surreal beauty of Lake Thun, Switzerland</figcaption>
-  </figure>
-
-  <figure>
-    <img src="images/paris.jpg" alt="paris">
-    <figcaption>Paris from the top of Eiffel tower</figcaption>
-  </figure>
-
-  <figure>
-    <img src="images/URO2026.jpg" alt="University">
-    <figcaption>MPS-MtL URO Batch 2026 at University of Göttingen :)</figcaption>
-  </figure>
-
-  <figure>
-    <img src="images/ictsgreen.jpeg" alt="ICTS">
-    <figcaption>Afternoons at ICTS-TIFR</figcaption>
-  </figure>
-
-  <figure>
-    <img src="images/sandakphu.jpeg" alt="Sandakphu">
-    <figcaption>At the highest point of West Bengal</figcaption>
-  </figure>
-
-  <figure>
-    <img src="images/iiserkafterashawoer.jpeg" alt="IISER">
-    <figcaption>আকাশ ভেঙে ঝরে অন্ধকারের বৃষ্টি</figcaption>
-  </figure>
-
-  <div class="research-figure">
+  <h1>Gallery</h1>
+  <div class="grid">
     <figure>
-      <video width="700" controls>
+      <img src="images/thun.jpg" alt="Lake Thun">
+      <figcaption>Surreal beauty of Lake Thun, Switzerland</figcaption>
+    </figure>
+    <figure>
+      <img src="images/paris.jpg" alt="View of Paris from the Eiffel Tower">
+      <figcaption>Paris from the top of the Eiffel Tower</figcaption>
+    </figure>
+    <figure>
+      <img src="images/URO2026.jpg" alt="URO 2026 batch at Göttingen">
+      <figcaption>MPS-MtL URO Batch 2026 at University of Göttingen :)</figcaption>
+    </figure>
+    <figure>
+      <img src="images/ictsgreen.jpeg" alt="ICTS campus">
+      <figcaption>Afternoons at ICTS-TIFR</figcaption>
+    </figure>
+    <figure>
+      <img src="images/sandakphu.jpeg" alt="Sandakphu">
+      <figcaption>At the highest point of West Bengal</figcaption>
+    </figure>
+    <figure>
+      <img src="images/iiserkafterashawoer.jpeg" alt="IISER Kolkata after a shower">
+      <figcaption lang="bn">আকাশ ভেঙে ঝরে অন্ধকারের বৃষ্টি</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo1.jpg" alt="Photo 1">
+      <figcaption>Innenstadt, Goettingen</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo2.jpg" alt="Photo 2">
+      <figcaption>Dubai at midnight</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo3.jpg" alt="Photo 3">
+      <figcaption>Somewhere in Grindewald</figcaption>
+    </figure>
+    <figure>
+      <video controls muted loop playsinline preload="metadata">
         <source src="images/vorticity.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
-      <figcaption>
-        ∇ × 𝐮(t) for the 2D Navier–Stokes equation
-      </figcaption>
+      <figcaption>Vorticity of 2D Navier–Stokes equation with a large scale forcing</figcaption>
+    </figure>
+    <figure>
+      <video controls muted loop playsinline preload="metadata">
+        <source src="images/S.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>Nematic order parameter of active nematics in the Stokes limit</figcaption>
+    </figure>
+    <figure>
+      <video controls muted loop playsinline preload="metadata">
+        <source src="images/vort.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>Vorticity of inertial active nematics with lagrangian trajectories</figcaption>
     </figure>
   </div>
 
-</div>  
-    
 </div>
+
+<dialog id="viewer"><img src="" alt=""></dialog>
+<script>
+  const viewer = document.getElementById('viewer');
+  const big = viewer.querySelector('img');
+  document.querySelectorAll('.grid img').forEach(img => {
+    img.tabIndex = 0;
+    const open = () => { big.src = img.src; big.alt = img.alt; viewer.showModal(); };
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+  });
+  viewer.addEventListener('click', () => viewer.close());
+</script>
 </body>
 </html>

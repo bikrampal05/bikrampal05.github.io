@@ -519,3 +519,13 @@ a:hover {
     width: 100%;
   }
 }
+
+
+.last-update {
+    text-align: right;
+    font-size: 0.8rem;
+    color: gray;
+    opacity: 0.55;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}

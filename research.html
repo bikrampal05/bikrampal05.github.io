@@ -2,13 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research – Bikram Pal</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page { box-sizing: border-box; width: auto; max-width: 1000px; margin-left: auto; margin-right: auto; }
+    .project { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem;
+               margin: 2rem 0; padding: 1.5rem; border: 1px solid rgba(128,128,128,.35); border-radius: 8px; }
+    .figure { display: grid; place-items: center; align-self: start; min-height: 220px; }
+    .figure > * { grid-area: 1 / 1; }
+    .figure span { opacity: .5; }
+    .figure img { width: 100%; height: auto; }
+    .figure:has(img) span { visibility: hidden; }
+    .details { display: flex; flex-direction: column; }
+    .project h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 .75rem; }
+    .project p { line-height: 1.6; margin: 0; }
+    .project .more { margin-top: auto; padding-top: 1rem; }
+    figure img { max-width: 100%; height: auto; }
+    .interests { background: rgba(128,128,128,.12); border-radius: 8px; padding: 1rem 1.5rem; margin: 1.5rem 0; }
+    .interests h2 { font-size: 1.2rem; margin: 0 0 .5rem; }
+    .interests p { margin: 0 0 .5rem; }
+    .interests ul { margin: 0; padding-left: 1.2rem; }
+    @media (max-width: 700px) { .project { grid-template-columns: 1fr; } }
+  </style>
 </head>
-
 <body>
 <div class="page">
-
 <p class="nav">
   <a href="index.html">Home</a>
   <a href="research.html">Research</a>
@@ -17,73 +36,66 @@
   <a href="gallery.html">Gallery</a>
   <a href="links.html">Links</a>
 </p>
-
 <h1>Research</h1>
-
-<p>
-  My research interest spans both equilibrium and non-equilibrium statistical physics. In this page I have given a brief description of the projects that
-  are of my current or previous interest. Most of them are guided by supervisor, although a few
-  are independent projects where I would be happy to collaborate! In that case please email me at bikram25052005[at]gmail[dot]com.
-</p>
-
-<div class="research-list">
-
-  <div class="research-item">
-    <h3><a href="projects/hard_rods.html">
-      Entropy of ordered nematic phase in hard rods on lattice
-    </a></h3>
-    <p>Phase transitions and entropy-driven ordering in lattice systems of hard rods.</p>
-  </div>
-
-  <div class="research-item">
-    <h3><a href="projects/fbm_percolation.html">
-      Ranked percolation on 2D fractional Brownian surfaces
-    </a></h3>
-    <p>Critical behaviour of percolation transitions on correlated random landscapes.</p>
-  </div>
-
-  <div class="research-item">
-    <h3><a href="projects/voigt_turbulence.html">
-      On scaling and multiscaling of Voigt turbulence
-    </a></h3>
-    <p>Scaling behaviour and dynamics of turbulence in Voigt-regularized models.</p>
-  </div>
-
-  <div class="research-item">
-    <h3><a href="projects/resistor_networks.html">
-      Conductance fluctuations in random resistor networks
-    </a></h3>
-    <p>Transport, fluctuations, and disorder effects in complex electrical networks.</p>
-  </div>
-
-  <div class="research-item">
-    <h3><a href="projects/ising_hyperuniformity.html">
-      Ising model on hyperuniform lattices
-    </a></h3>
-    <p>Critical behaviour and universality in correlated disordered systems.</p>
-  </div>
-
-  <div class="research-item">
-    <h3><a href="projects/btw_sandpile.html">
-      Geometry and correlations in the BTW sandpile model
-    </a></h3>
-    <p>Activity fields, spatial correlations, and multifractality in self-organized critical systems.</p>
-  </div>
-
+<div class="interests">
+  <h2>Current research interests</h2>
+  <p>My research interests broadly lie in equilibrium and non-equilibrium statistical physics. I am particularly interested to understand how large-scale collective behaviour emerges from fluctuations, activity and disorder in different systems. I prefer to deal problems in</p>
+  <ul>
+    <li>Active matter and active field theories</li>
+    <li>Nonequilibrium phase separation, including motility-induced phase separation</li>
+    <li>Critical phenomena and renormalization group methods</li>
+    <li>Stochastic field theories, interface growth and disordered systems</li>
+    <li>Fluid turbulence and hydrodynamics</li>
+  </ul>
 </div>
-
-<p class="funding">
-  Some of the works above were carried out during my term at ICTS-TIFR as an NIUS scholar and I acknowlegde
-  NIUS program of HBCSE-TIFR funded by the Department of Atomic Energy, Govt. of India (Project No. RTI4001).
-</p>
-
- <figure>
-    <img src="images/collab.jpg" alt="supporting institute" style="width: 400px; height:200px;">
- </figure>
- 
-
-
-
+<h2>Past works</h2>
+<div class="research-list">
+  <article class="project">
+    <div class="figure">
+      <span>Figure</span>
+      <img src="images/paper4.jpeg" alt="Figure for Theory of intermittency in active nematics" onerror="this.remove()">
+    </div>
+    <div class="details">
+      <h2>Theory of intermittency in active nematics</h2>
+      <p>In the Stokes limit, we determine vorticity around an isolated defect in active nematic flows. In the dilute-defect regime, where defects are well separated, we derive the first- and second-difference equal-time velocity structure functions and obtain their scaling exponents. Our results reveal intermittent bi-fractal scaling in both first- and second-difference structure functions. Direct numerical simulations provide numerical evidence for the analytical predictions over the investigated range of parameters.</p>
+      <p class="more"><a href="https://arxiv.org/abs/2612.31225"><strong>B. Pal</strong>, <em>A theory of intermittency in active nematics at a low density of defects</em> (2026)</a></p>
+    </div>
+  </article>
+  <article class="project">
+    <div class="figure">
+      <span>Figure</span>
+      <img src="images/paper3.jpeg" alt="Figure for Evidence of intermittency in active nematics" onerror="this.remove()">
+    </div>
+    <div class="details">
+      <h2>Evidence of intermittency in active nematics</h2>
+      <p>We show that active nematic turbulence is intermittent even without an energy cascade. In the Stokes limit, intermittency appears in the second-difference Eulerian velocity differences. When inertia is restored, varying the activity gives three distinct dynamical states with new scalings of the energy spectrum, which point towards a possible new universality in inertial active nematics. In one of these states, intermittency already appears in the first-difference increments, in both Eulerian and Lagrangian statistics. Furthermore, we show extreme dissipation events are concentrated near +1/2 topological defects in the flow.</p>
+      <p class="more"><a href="https://arxiv.org/abs/2612.19177"><strong>B. Pal</strong> and A. Kankaria, <em>Signatures of intermittency in active nematic turbulence</em> (2026)</a></p>
+    </div>
+  </article>
+  <article class="project">
+    <div class="figure">
+      <span>Figure</span>
+      <img src="images/paper2.jpeg" alt="Figure for Dynamic multiscaling and bottlenecks in Voigt turbulence" onerror="this.remove()">
+    </div>
+    <div class="details">
+      <h2>Dynamic multiscaling and bottlenecks in Voigt turbulence</h2>
+      <p>We study bottleneck formation in turbulence using the Voigt–regularised SABRA shell model and direct numerical simulations of the Navier–Stokes–Voigt equations. We find a Kolmogorov inertial range, an intermediate partially thermalised range and a high-wavenumber equilibrium range, with intermittency progressively suppressed at small scales. Our results suggest that bottlenecks might arise from a scale-dependent slowdown of nonlinear interactions and incipient thermalisation, rather than purely from dissipation. For small <i>α</i>, the Voigt model should reproduce Navier–Stokes turbulence, making it an excellent practical approximation.</p>
+      <p class="more" style="font-size: 0.9em;"><a href="https://arxiv.org/abs/2608.27355">A. Kankaria<sup>†</sup>, <strong>B. Pal</strong><sup>†</sup>, E. S. Titi and S. S. Ray, <em>Dynamical slowdown, bottlenecks, and multiscaling in Voigt-regularised turbulence</em> (2026)</a> <sup>†</sup><sub>contributed equally</sub></p>
+    </div>
+  </article>
+  <article class="project">
+    <div class="figure">
+      <span>Figure</span>
+      <img src="images/paper1.jpeg" alt="Figure for Conductance fluctuations in random resistor networks" onerror="this.remove()">
+    </div>
+    <div class="details">
+      <h2>Conductance fluctuations in random resistor networks</h2>
+      <p>We study conductance fluctuations in random resistor networks with hyperuniform bond disorder, where the fluctuations of the number of bonds present in a test volume <i>V</i> scale as <i>V</i><sup>−<i>a</i></sup> with <i>a</i> &gt; 1/2. Since small changes in the concentration of bonds present in a local region give rise to a proportionate increase in the locally averaged conductance, one may expect that in hyperuniform disorder, conductance fluctuations will also be suppressed. We argue that this is not the case: conductance fluctuations scale as <i>L</i><sup>−<i>d</i>/2</sup> for a sampling size <i>L</i>. We show numerical results for <i>d</i> = 2.</p>
+      <p class="more"><a href="https://doi.org/10.1088/1742-5468/ae64e0"><strong>B. Pal</strong>, <em>Conductance fluctuations in random resistor networks with hyperuniform disorder</em>, J. Stat. Mech. 053205 (2026)</a></p>
+    </div>
+  </article>
+</div>
+<p class="last-update">Last updated: December 22, 2026</p>
 </div>
 </body>
 </html>

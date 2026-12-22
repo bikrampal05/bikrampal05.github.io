@@ -5,11 +5,22 @@
   <title>Links – Bikram Pal</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .tabs { display: flex; flex-wrap: wrap; gap: 0 1.6em; border-bottom: 1px solid #ccc; margin: 1.2em 0 0.8em; }
+    .tabs button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 0.5em 0; cursor: pointer; opacity: 0.6; }
+    .tabs button:hover { opacity: 1; }
+    .tabs button[aria-pressed="true"] { opacity: 1; font-weight: bold; border-bottom-color: currentColor; }
+    .notes ul { list-style: none; margin: 0; padding: 0; }
+    .notes li { display: flex; gap: 1em; padding: 0.55em 0; border-bottom: 1px solid #eee; }
+    .notes .code { flex: 0 0 5.5em; opacity: 0.6; font-variant-numeric: tabular-nums; }
+    .notes li a { text-decoration: none; }
+    .notes li a:hover { text-decoration: underline; }
+    .notes li { display: block; }
+    .meta { display: block; opacity: 0.6; font-size: 0.9em; }
+  </style>
 </head>
-
 <body>
 <div class="page">
-
   <p class="nav">
     <a href="index.html">Home</a>
     <a href="research.html">Research</a>
@@ -18,45 +29,70 @@
     <a href="gallery.html">Gallery</a>
     <a href="links.html" class="current">Links</a>
   </p>
-
-  <h1>Links</h1>
-  <p>
-     This is a place where I share some interesting stuff that are avaialble on the internet and free to use. Most of them are related to mathematics and less physics (due to a personal bias).
-  </p>
-  <ul>
-    <li><a href="https://worrydream.com/refs/Lockhart_2002_-_A_Mathematician's_Lament.pdf" target="_blank"><em>A Mathematician's Lament</em> by Paul Lockhart</a> - a personal recomendation</li>
-    <li><a href="https://arxiv.org/abs/math/9404236" target="_blank">On proof and progress in mathematics
- by William P. Thurston</a></li>
-    <li><a href="https://www.dpmms.cam.ac.uk/%7Ewtg10/2cultures.pdf" target="_blank">The Two Cultures of Mathematics. by W. T. Gowers</a></li>
-    <li><a href="https://www.its.caltech.edu/~kip/index.html/KipTechWritingTips.pdf" target="_blank">Scientific Writing tips</a> by Professor Kip Throne (a must read)</li>
-    <li><a href="https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society-new-series/volume-78/issue-5/Missed-opportunities/bams/1183533964.full" target="_blank">Missed opportunities by Freeman J. Dyson
-</a></li>
-    <li><a href="https://arxiv.org/abs/0712.1320" target="_blank">A beginner's guide to forcing
- by Timothy Y. Chow
-</a></li>
-    <li><a href="https://arxiv.org/abs/math/0702396" target="_blank">What is good mathematics?
- by Terence Tao</a></li>
-    <li><em>On the number of primes less than a given magnitude</em> by Riemann</li>
-    <li><a href="https://mathoverflow.net/questions/363119/every-mathematician-has-only-a-few-tricks" target="_blank">Every mathematician has only a few tricks
-</a> - a personal favourite</li>
-    <li><a href="https://physics.stackexchange.com/questions/101187/best-sets-of-physics-lecture-notes-and-articles" target="_blank">Physics Lecture notes and courses</a>(a comprehensive list in stack exachange)</li>
-    <li><a href="https://www.johncardy.com/artwork" target="_blank">Art gallery</a> of Prof. John Cardy</li>
-    <li><a href="https://arxiv.org/abs/1709.03087" target="_blank">On the relationship of Mathematics to the real world
-</a> by Prof. Deepak Dhar</li>
-    <li><a href="https://arxiv.org/abs/1301.1892" target="_blank">The Enigma of Entropy</a> by Prof. Deepak Dhar</li>
-    <li><a href="https://math.ucr.edu/home/baez/" target="_blank">Webpage</a> of Prof. John Baez</li>
-    <li><a href="https://webspace.science.uu.nl/~hooft101/" target="_blank">Webpage</a> of Prof. Gerard 't Hooft (No less than a gold mine)</li>
-    <li><a href="https://physics.stackexchange.com/questions/122570/what-is-more-fundamental-fields-or-particles" target="_blank">What is more fundamental: fields or particles?</a></li>
-    <li><a href="https://physics.stackexchange.com/questions/37617/why-is-the-partition-function-called-partition-function" target="_blank">Why partition function is called <em>partition function</em>?</a></li>
-    <li><a href="https://www.solipsys.co.uk/new/TheFourPointsPuzzle.html?FourPointsTwoDistancesProof" target="_blank">Four point two distance problem</a> (Pretty fun)</li>
-    <li><a href="https://physics.stackexchange.com/questions/5265/cooling-a-cup-of-coffee-with-help-of-a-spoon" target="_blank">Cooling a cup of coffee with help of a spoon</a>(peak)</li>
-   </ul>
-
-
-
-
-
-
+  <div class="notes">
+<h1>Links</h1>
+<p>Some interesting things that are freely available on the internet.</p>
+<section data-term="On mathematics">
+<h2>On mathematics</h2>
+<ul>
+<li><a href="https://worrydream.com/refs/Lockhart_2002_-_A_Mathematician's_Lament.pdf" target="_blank">A Mathematician's Lament</a><span class="meta">Paul Lockhart, <em>a personal recommendation</em></span></li>
+<li><a href="https://arxiv.org/abs/math/9404236" target="_blank">On Proof and Progress in Mathematics</a><span class="meta">William P. Thurston</span></li>
+<li><a href="https://www.dpmms.cam.ac.uk/%7Ewtg10/2cultures.pdf" target="_blank">The Two Cultures of Mathematics</a><span class="meta">W. T. Gowers</span></li>
+<li><a href="https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society-new-series/volume-78/issue-5/Missed-opportunities/bams/1183533964.full" target="_blank">Missed Opportunities</a><span class="meta">Freeman J. Dyson</span></li>
+<li><a href="https://arxiv.org/abs/math/0702396" target="_blank">What Is Good Mathematics?</a><span class="meta">Terence Tao</span></li>
+<li><a href="https://mathoverflow.net/questions/363119/every-mathematician-has-only-a-few-tricks" target="_blank">Every mathematician has only a few tricks</a><span class="meta">MathOverflow, <em>a personal favourite</em></span></li>
+<li><a href="https://arxiv.org/abs/1709.03087" target="_blank">On the relationship of mathematics to the real world</a><span class="meta">Deepak Dhar</span></li>
+</ul>
+</section>
+<section data-term="Reading">
+<h2>Reading</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/0712.1320" target="_blank">A Beginner's Guide to Forcing</a><span class="meta">Timothy Y. Chow</span></li>
+<li>On the Number of Primes Less Than a Given Magnitude<span class="meta">Bernhard Riemann</span></li>
+<li><a href="https://arxiv.org/abs/1301.1892" target="_blank">The Enigma of Entropy</a><span class="meta">Deepak Dhar</span></li>
+<li><a href="https://www.its.caltech.edu/~kip/index.html/KipTechWritingTips.pdf" target="_blank">Scientific writing tips</a><span class="meta">Kip Thorne, <em>a must read</em></span></li>
+</ul>
+</section>
+<section data-term="Notes and webpages">
+<h2>Notes and webpages</h2>
+<ul>
+<li><a href="https://physics.stackexchange.com/questions/101187/best-sets-of-physics-lecture-notes-and-articles" target="_blank">Physics lecture notes and courses</a><span class="meta">Physics Stack Exchange, <em>a comprehensive list</em></span></li>
+<li><a href="https://math.ucr.edu/home/baez/" target="_blank">Webpage of John Baez</a></li>
+<li><a href="https://webspace.science.uu.nl/~hooft101/" target="_blank">Webpage of Gerard ’t Hooft</a><span class="meta"><em>no less than a gold mine</em></span></li>
+<li><a href="https://www.johncardy.com/artwork" target="_blank">Art gallery of John Cardy</a></li>
+</ul>
+</section>
+<section data-term="Questions and puzzles">
+<h2>Questions and puzzles</h2>
+<ul>
+<li><a href="https://physics.stackexchange.com/questions/122570/what-is-more-fundamental-fields-or-particles" target="_blank">What is more fundamental: fields or particles?</a><span class="meta">Physics Stack Exchange</span></li>
+<li><a href="https://physics.stackexchange.com/questions/37617/why-is-the-partition-function-called-partition-function" target="_blank">Why is the partition function called the <em>partition function</em>?</a><span class="meta">Physics Stack Exchange</span></li>
+<li><a href="https://physics.stackexchange.com/questions/5265/cooling-a-cup-of-coffee-with-help-of-a-spoon" target="_blank">Cooling a cup of coffee with the help of a spoon</a><span class="meta">Physics Stack Exchange, <em>peak</em></span></li>
+<li><a href="https://www.solipsys.co.uk/new/TheFourPointsPuzzle.html?FourPointsTwoDistancesProof" target="_blank">The four points, two distances puzzle</a><span class="meta"><em>pretty fun</em></span></li>
+</ul>
+</section>
+  </div>
+<p class="last-update">Last updated: August 21, 2026</p>
 </div>
+<script>
+  const sections = [...document.querySelectorAll('.notes section')];
+  const bar = document.createElement('div');
+  bar.className = 'tabs';
+  const buttons = sections.map((section, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = section.dataset.term;
+    b.onclick = () => show(i);
+    section.querySelector('h2').hidden = true;
+    bar.appendChild(b);
+    return b;
+  });
+  function show(i) {
+    sections.forEach((s, j) => s.hidden = j !== i);
+    buttons.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  }
+  sections[0].before(bar);
+  show(0);
+</script>
 </body>
 </html>
